@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deskline-survey-sparrow"
+version = "0.1.0"
+description = "Python client for the Deskline Survey Sparrow API: live Survey Sparrow records through unified dispatch, hosted connect, and webhooks."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "Apache-2.0" }
+authors = [
+    { name = "Deskline LLC", email = "aidansowa@deskline.dev" },
+]
+keywords = ["survey-sparrow", "survey-sparrow-api", "forms", "api", "sdk", "mcp", "deskline", "python"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://deskline.dev"
+Documentation = "https://deskline.dev/docs"
+Repository = "https://github.com/deskline-dev/survey-sparrow-python"
+Issues = "https://github.com/deskline-dev/survey-sparrow-python/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+deskline_survey_sparrow = ["py.typed"]
